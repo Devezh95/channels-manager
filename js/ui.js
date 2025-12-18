@@ -10,10 +10,6 @@ function renderChannels(data) {
 
   data.forEach((channel) => {
     const row = document.createElement("tr");
-    const statusClass =
-      channel.status === "authorized"
-        ? "status-authorized"
-        : "status-unauthorized";
 
     row.innerHTML = `
             <td>${channel.name}</td>
@@ -23,9 +19,7 @@ function renderChannels(data) {
                 Профиль<br> ${channel.profile}
             </td>
             <td>
-                <span class="status ${statusClass}">
-                    Авторизуйтесь
-                </span>
+                Авторизуйтесь
             </td>
             <td>
                 <div class="actions-menu">
