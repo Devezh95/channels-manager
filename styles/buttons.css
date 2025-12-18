@@ -1,0 +1,136 @@
+.btn-add,
+.btn-submit,
+.btn-close-qr {
+    background: var(--gradient-primary);
+    color: var(--color-white);
+    border: none;
+    border-radius: var(--border-radius-md);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-primary);
+}
+
+.btn-add:hover,
+.btn-submit:hover,
+.btn-close-qr:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-primary-hover);
+}
+
+.btn-add:active,
+.btn-submit:active,
+.btn-close-qr:active {
+    transform: translateY(0);
+}
+
+.btn-add {
+    padding: var(--spacing-md) var(--spacing-lg);
+    font-size: var(--font-size-base);
+    white-space: nowrap;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: var(--spacing-md);
+    font-size: var(--font-size-base);
+    margin-top: var(--spacing-md);
+}
+
+.btn-close-qr {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-size: var(--font-size-sm);
+    align-self: flex-start;
+}
+
+.btn-menu {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: var(--color-text-light);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    transition: all var(--transition-base);
+    border-radius: var(--border-radius-sm);
+    line-height: 1;
+}
+
+.btn-menu:hover {
+    color: var(--color-text);
+    background-color: var(--color-border-lighter);
+}
+
+.btn-menu:active {
+    transform: scale(0.95);
+}
+
+.close {
+    font-size: 28px;
+    font-weight: var(--font-weight-bold);
+    color: var(--color-aaa);
+    cursor: pointer;
+    transition: color var(--transition-base);
+    background: none;
+    border: none;
+    padding: 0;
+    line-height: 1;
+}
+
+.close:hover {
+    color: #000;
+}
+
+.btn-cancel {
+    background-color: var(--color-gray-light);
+    color: var(--color-text);
+    flex: 1;
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border: none;
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.btn-cancel:hover {
+    background-color: var(--color-border);
+    transform: translateY(-1px);
+}
+
+.btn-cancel:active {
+    transform: translateY(0);
+}
+
+.btn-delete-confirm {
+    background: var(--gradient-danger);
+    color: var(--color-white);
+    flex: 1;
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border: none;
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-danger);
+}
+
+.btn-delete-confirm:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-danger-hover);
+}
+
+.btn-delete-confirm:active {
+    transform: translateY(0);
+}
+
+.btn {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border: none;
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}

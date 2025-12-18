@@ -1,0 +1,111 @@
+.qr-tab {
+    padding: 0 !important;
+}
+
+.qr-header {
+    padding: var(--spacing-2xl) var(--spacing-3xl) var(--spacing-lg) var(--spacing-3xl);
+    border-bottom: 1px solid var(--color-border-lighter);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.qr-header h3 {
+    margin: 0;
+    color: var(--color-text);
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: -0.5px;
+}
+
+.qr-status-dot {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background: var(--color-primary);
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse 2s infinite;
+    flex-shrink: 0;
+}
+
+.qr-status {
+    color: var(--color-text-lighter);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-normal);
+}
+
+.qr-content-wrapper {
+    display: flex;
+    gap: var(--spacing-3xl);
+    padding: var(--spacing-2xl) var(--spacing-3xl);
+    align-items: flex-start;
+}
+
+.qr-left-section {
+    flex-shrink: 0;
+}
+
+.qr-code-display {
+    background: var(--color-white);
+    border: 2px dashed var(--color-border);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-lg);
+    width: 320px;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-base);
+    overflow: hidden;
+}
+
+.qr-code-display:hover {
+    box-shadow: var(--shadow-md);
+    border-color: var(--color-primary);
+}
+
+.qr-code-display canvas,
+.qr-code-display img {
+    height: auto;
+    display: block;
+    width: 100%;
+}
+
+.qr-right-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.qr-instructions {
+    background: var(--color-white);
+    padding: 0;
+    border-radius: 0;
+    border-left: none;
+    margin: 0;
+}
+
+.qr-instructions ol {
+    margin: 0;
+    padding-left: var(--spacing-xl);
+    color: var(--color-text);
+    font-size: var(--font-size-sm);
+    line-height: 1.8;
+}
+
+.qr-instructions li {
+    margin-bottom: var(--spacing-sm);
+    font-weight: var(--font-weight-normal);
+}
+
+.qr-instructions li:last-child {
+    margin-bottom: 0;
+}
